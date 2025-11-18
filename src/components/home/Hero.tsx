@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Calendar, BookOpen, ArrowRight } from "lucide-react";
-
+import bg from "@/assets/bg.jpeg";
 export const Hero = () => {
   return (
     <section className="relative py-20 md:py-32 overflow-hidden">
@@ -60,13 +60,22 @@ export const Hero = () => {
 
           {/* Hero Image */}
           <div className="relative">
-            <div className="aspect-square rounded-3xl bg-gradient-to-br from-primary/20 to-secondary/20 shadow-medium overflow-hidden">
+            {/* <div className="aspect-square rounded-3xl bg-gradient-to-br from-primary/20 to-secondary/20 shadow-medium overflow-hidden">
               <img
                 src="src/assets/bg.jpeg"
                 alt="Mental wellness professional"
                 className="w-full h-full object-cover"
               />
-            </div>
+
+            </div> */}
+
+            <div className="aspect-square rounded-3xl bg-gradient-to-br from-primary/20 to-secondary/20 shadow-medium overflow-hidden">
+    <img
+      src={bg}
+      alt="Mental wellness professional"
+      className="w-full h-full object-cover"
+    />
+  </div>
             {/* Floating card */}
             <div className="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-medium p-6 max-w-xs">
               <div className="flex items-center gap-4">
